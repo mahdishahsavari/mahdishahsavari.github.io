@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+
+  <title>Mahdi Shahsavari — Machine Learning &amp; NLP Researcher</title>
+  <meta name="description" content="Academic homepage of Mahdi Shahsavari, M.Sc. in Computer Science (Data Mining) at Kharazmi University. Research on uncertainty quantification, conformal prediction, reliable LLMs, tabular ML, and physics-inspired machine learning.">
+  <meta name="author" content="Mahdi Shahsavari">
+  <link rel="canonical" href="https://mahdishahsavari.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mahdi Shahsavari — Machine Learning &amp; NLP Researcher">
+  <meta property="og:description" content="M.Sc. in Computer Science (Data Mining) at Kharazmi University. Research in uncertainty quantification, conformal prediction, reliable LLMs, and physics-inspired ML.">
+  <meta property="og:url" content="https://mahdishahsavari.github.io/">
+  <meta property="og:image" content="https://mahdishahsavari.github.io/assets/profile.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Academic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data for Google & Scholar Discovery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mahdi Shahsavari",
+    "url": "https://mahdishahsavari.github.io/",
+    "image": "https://mahdishahsavari.github.io/assets/profile.jpg",
+    "email": "mailto:m.shahsavari@khu.ac.ir",
+    "jobTitle": "Machine Learning & NLP Researcher",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kharazmi University"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Kharazmi University"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Shahid Beheshti University"
+      }
+    ],
+    "knowsAbout": [
+      "Uncertainty Quantification",
+      "Conformal Prediction",
+      "Large Language Models",
+      "Tabular Machine Learning",
+      "Physics-Inspired Machine Learning",
+      "Persian Natural Language Processing"
+    ],
+    "sameAs": [
+      "https://github.com/mahdishahsavari",
+      "https://scholar.google.com/citations?user=4eQ_SuMAAAAJ&hl=en",
+      "https://huggingface.co/mahdishahsavari"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-name">Mahdi Shahsavari</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#systems">Applied AI</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+        <span class="theme-option theme-to-dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <span class="sr-only">Switch to dark theme</span>
+        </span>
+        <span class="theme-option theme-to-light">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span class="sr-only">Switch to light theme</span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO / ABOUT -->
+    <section id="about" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Applying for Funded PhD Positions in Europe (ML / NLP)
+          </p>
+
+          <h1>Mahdi Shahsavari</h1>
+          <p class="hero-subtitle">
+            M.Sc. in Computer Science (Data Mining) · Kharazmi University, Tehran
+          </p>
+
+          <p class="lead">
+            I study how machine learning models and language models behave when real-world distributions shift — and how to pair predictive models with calibrated uncertainty guarantees and deterministic reasoning tools rather than ungrounded heuristics.
+          </p>
+
+          <p class="bio-body">
+            My research spans <strong>uncertainty quantification</strong>, <strong>conformal prediction</strong> under temporal and cross-lingual shift, <strong>grounded tool-calling LLMs</strong>, and <strong>physics-inspired Hilbert-space learning</strong>. Alongside academic research, I spent two years building and deploying production actuarial risk-scoring and open-source LLM systems, preceded by three years of full-stack software engineering.
+          </p>
+
+          <ul class="interest-tags" aria-label="Research interests">
+            <li>Uncertainty Quantification</li>
+            <li>Conformal Prediction</li>
+            <li>Reliable &amp; Grounded LLMs</li>
+            <li>Tabular ML</li>
+            <li>Physics-Inspired ML</li>
+            <li>Persian NLP</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://scholar.google.com/citations?user=4eQ_SuMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+              Google Scholar
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/mahdishahsavari" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+            <a class="btn btn-secondary" href="https://huggingface.co/mahdishahsavari" target="_blank" rel="noopener noreferrer">
+              Hugging Face
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              Contact &amp; CV
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile overview">
+          <div class="portrait-wrap">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Mahdi Shahsavari"
+              width="320"
+              height="320"
+              fetchpriority="high"
+            >
+          </div>
+          <dl class="quick-facts">
+            <div>
+              <dt>Affiliation</dt>
+              <dd>Kharazmi University, Tehran</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>M.Sc. CS (Data Mining) · GPA 16.79/20</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>ML, NLP &amp; Uncertainty</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:m.shahsavari@khu.ac.ir">m.shahsavari@khu.ac.ir</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RECENT UPDATES -->
+    <section class="section section-compact" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="news-strip">
+          <h2 id="news-heading" class="eyebrow">Recent Milestones</h2>
+          <ul class="news-list">
+            <li>
+              <time datetime="2026">2026</time>
+              <span>Released open-source PyTorch library and preprint for <strong>Atomic Orbital Machine Learning (AOML)</strong>, currently under review at <em>Applied Intelligence</em> (Springer).</span>
+            </li>
+            <li>
+              <time datetime="2026">2026</time>
+              <span>Published SSRN preprint and open-source benchmark suite for my M.Sc. thesis on <strong>actuarial fire insurance pricing &amp; grounded LLM reasoning</strong> (166,773 policies).</span>
+            </li>
+            <li>
+              <time datetime="2026">2026</time>
+              <span>Released reproducible conformal prediction benchmarks testing <strong>cross-lingual shift in LLMs</strong> (English → Persian) and <strong>temporal shift in TabPFN-2</strong>.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS & PREPRINTS -->
+    <section id="publications" class="section" aria-labelledby="publications-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Publications &amp; Preprints</p>
+            <h2 id="publications-heading">Research Papers</h2>
+          </div>
+          <a class="section-link" href="https://scholar.google.com/citations?user=4eQ_SuMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+            View Google Scholar →
+          </a>
+        </div>
+
+        <div class="pub-list">
+          <!-- Paper 1: AOML -->
+          <article class="pub-card">
+            <div class="pub-meta">
+              <span class="badge badge-review">Under Review · Applied Intelligence (Springer)</span>
+              <span class="pub-year">2026</span>
+            </div>
+            <h3>Atomic Orbital Machine Learning: A Hilbert-Space Learning Framework via Schrödinger Potential Dynamics and Quantum Density Matrix Interference</h3>
+            <p class="pub-authors"><strong>Mahdi Shahsavari</strong></p>
+            <p class="pub-summary">
+              Recasts supervised and unsupervised learning in continuous Hilbert spaces <em>L</em><sup>2</sup>(&#x211D;<sup>3</sup>) via normalized quantum wavefunctions, unifying classification, regression, and clustering with training-size-independent <em>O</em>(<em>C</em> · <em>K</em>) inference latency (<code>2.1–3.1 ms</code> flat vs. <code>5.5×</code> growth for SVC) and smooth noise robustness.
+            </p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://www.researchsquare.com/article/rs-11852154/v1" target="_blank" rel="noopener noreferrer">Preprint (Research Square)</a>
+              <a class="pill-link" href="https://doi.org/10.5281/zenodo.21939942" target="_blank" rel="noopener noreferrer">Zenodo DOI</a>
+              <a class="pill-link" href="https://github.com/mahdishahsavari/AOML" target="_blank" rel="noopener noreferrer">Code &amp; CI Package</a>
+              <button type="button" class="pill-link pill-button" data-open-dialog="bibtex-aoml">BibTeX</button>
+            </div>
+            <details class="abstract-disclosure">
+              <summary>Read abstract</summary>
+              <p>
+                Classical machine learning models operate in finite-dimensional Euclidean feature spaces and rely on stacked parametric transformations to approximate nonlinear decision boundaries. We introduce Atomic Orbital Machine Learning (AOML), a paradigm that recasts learning in continuous Hilbert spaces by encoding data instances as quantum wavefunctions within an atomic potential field. AOML operates through two dual, fully differentiable inference pathways — Schrödinger Potential Dynamics and Quantum Density Matrix Statistics — both yielding O(C·K) inference complexity independent of training set size M. Validated across eight benchmarks spanning classification, regression, and clustering, AOML confirms M-independent latency alongside competitive accuracy and smoother relative degradation under input noise.
+              </p>
+            </details>
+          </article>
+
+          <!-- Paper 2: Thesis / SSRN -->
+          <article class="pub-card">
+            <div class="pub-meta">
+              <span class="badge badge-preprint">M.Sc. Thesis · Preprint on SSRN</span>
+              <span class="pub-year">2026</span>
+            </div>
+            <h3>Development of an Intelligent System for Rate Prediction and Risk Analysis in Fire Insurance</h3>
+            <p class="pub-authors"><strong>Mahdi Shahsavari</strong>, Zahra Nilforoushan, Keivan Borna</p>
+            <p class="pub-summary">
+              Evaluates six tabular model families (Tweedie GLM, LightGBM, XGBoost, CatBoost, Entity-Embedding MLP, Stacking) and zero-shot Kumo Tabular on 166,773 fire insurance policies under a temporal, endorsement-safe split (Gini <code>0.96+</code>, &gt;10× external claims lift across risk tiers), paired with a hardware-agnostic grounded tool-calling LLM agent (<code>Qwen3-32B</code>: <code>3/3</code> accurate with tools vs. <code>1/3</code> without tools).
+            </p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709018" target="_blank" rel="noopener noreferrer">Preprint (SSRN)</a>
+              <a class="pill-link" href="https://github.com/mahdishahsavari/fire-insurance-risk-agent" target="_blank" rel="noopener noreferrer">Code &amp; Benchmarks</a>
+              <button type="button" class="pill-link pill-button" data-open-dialog="bibtex-thesis">BibTeX</button>
+            </div>
+            <details class="abstract-disclosure">
+              <summary>Read abstract</summary>
+              <p>
+                Following tariff deregulation in fire insurance, manual underwriting introduces coarse risk buckets and substantial pricing dispersion. We design an end-to-end two-phase system evaluated on 166,773 policies: Phase 1 models base, extra-peril, and cover rates with distribution-matched Huber/Tweedie objectives, out-of-time endorsement-safe splits, cluster-bootstrap significance testing, and zero-shot tabular foundation model evaluation (Kumo Tabular), producing a composite Risk Score validated against 3-year claims history (>10× lift). Phase 2 introduces a grounded tool-calling LLM agent (SHAP attribution, counterfactual what-if simulation, portfolio quantile comparison) over a unified MLX/CUDA/Cloud backend, demonstrating that calibrated ML models should set rates while LLMs provide faithful, tool-grounded underwriting explanations.
+              </p>
+            </details>
+          </article>
+
+          <!-- Manuscripts under Double-Blind Review -->
+          <div class="review-note">
+            <strong>Additional Manuscripts Under Double-Blind Review:</strong>
+            Two companion manuscripts derived from my M.Sc. research — investigating underwriting rate heaping, latent coarsening models, and set-valued online conformal guardrails — are currently prepared/submitted for double-blind actuarial and statistics journals. Titles and code repositories will be linked upon completion of peer review.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN-SOURCE RESEARCH & BENCHMARKS -->
+    <section id="research" class="section section-alt" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Open-Source Code &amp; Empirical Studies</p>
+            <h2 id="research-heading">Selected Research Projects</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter research projects by topic">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="uncertainty" aria-pressed="false">Uncertainty &amp; Conformal</button>
+            <button type="button" class="filter-btn" data-filter="llm" aria-pressed="false">LLMs &amp; Agents</button>
+            <button type="button" class="filter-btn" data-filter="physics" aria-pressed="false">Physics-Inspired ML</button>
+            <button type="button" class="filter-btn" data-filter="education" aria-pressed="false">Teaching</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- AOML -->
+          <article class="project-card" data-tags="physics">
+            <figure class="card-figure">
+              <img
+                src="assets/fig_aoml_scaling.png"
+                alt="Inference latency scaling curve showing AOML remaining flat across training size M while SVC grows 5.5x"
+                width="600"
+                height="420"
+                loading="lazy"
+              >
+            </figure>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">Physics-Inspired ML · PyTorch</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/AOML" target="_blank" rel="noopener noreferrer">AOML — Atomic Orbital Machine Learning</a></h3>
+              <p>
+                Tested PyTorch &amp; scikit-learn-compatible package implementing Schrödinger Potential Dynamics and Quantum Density Matrix interference for classification, regression, and clustering with 51 passing unit tests.
+              </p>
+              <div class="card-footer">
+                <span class="metric-chip">O(C·K) latency</span>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/AOML" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fire Insurance Risk Agent -->
+          <article class="project-card" data-tags="uncertainty llm">
+            <figure class="card-figure">
+              <img
+                src="assets/fig_thesis_models.png"
+                alt="Bar charts comparing R2, MAE, and Normalized Gini across LightGBM, XGBoost, CatBoost, MLP, Stacking, and Average for three insurance rate targets"
+                width="600"
+                height="210"
+                loading="lazy"
+              >
+            </figure>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">Tabular ML · Grounded LLM Agent</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/fire-insurance-risk-agent" target="_blank" rel="noopener noreferrer">Fire Insurance Risk Pricing &amp; Grounded Agent</a></h3>
+              <p>
+                End-to-end actuarial benchmark (GBDTs, Entity-Embedding MLP, Stacking, Zero-Shot Kumo Tabular) paired with a hardware-agnostic tool-calling LLM agent (<code>MLX</code> / <code>CUDA</code> / <code>HF</code>) and React + FastAPI demo.
+              </p>
+              <div class="card-footer">
+                <span class="metric-chip">Gini 0.96+ · 10× lift</span>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/fire-insurance-risk-agent" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Conformal Language Shift -->
+          <article class="project-card" data-tags="uncertainty llm">
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">NLP · Conformal Prediction</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/conformal-language-shift" target="_blank" rel="noopener noreferrer">conformal-language-shift</a></h3>
+              <p>
+                Investigates whether a 90% split conformal coverage guarantee calibrated on English multiple-choice questions survives translation into Persian (2,000 Global-MMLU pairs, 300 splits; Qwen3-4B &amp; Gemma 4 E2B). Shows APS undercovers on both models (<code>0.862</code>, <code>0.853</code>) and LAC breaks sharply on Gemma 4 (<code>0.829</code>).
+              </p>
+              <div class="card-footer">
+                <span class="metric-chip">Global-MMLU · EN→FA</span>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/conformal-language-shift" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Temporal Conformal Tabular -->
+          <article class="project-card" data-tags="uncertainty">
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">Tabular ML · Distribution Shift</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/temporal-conformal-tabular" target="_blank" rel="noopener noreferrer">temporal-conformal-tabular</a></h3>
+              <p>
+                Tests whether 90% conformal intervals from TabPFN-2 and GBDTs stay valid under chronological time splits across three UCI datasets. Demonstrates that random splits mask severe drift (dropping to <code>0.683</code> in 30-day blocks) and shows Adaptive Conformal Inference (ACI) restores stable <code>0.900–0.905</code> coverage.
+              </p>
+              <div class="card-footer">
+                <span class="metric-chip">TabPFN-2 · CQR · ACI</span>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/temporal-conformal-tabular" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Modern LLM Architecture -->
+          <article class="project-card" data-tags="llm">
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">LLM Systems · PyTorch</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/Modern-LLM-Architecture" target="_blank" rel="noopener noreferrer">Modern-LLM-Architecture</a></h3>
+              <p>
+                Clean, modular, unit-tested PyTorch implementation of modern LLaMA/Mistral-style Transformer components from scratch: Grouped Query Attention (GQA), Rotary Position Embeddings (RoPE), SwiGLU feed-forward layers, RMSNorm, and causal masking.
+              </p>
+              <div class="card-footer">
+                <span class="metric-chip">GQA · RoPE · SwiGLU</span>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/Modern-LLM-Architecture" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Persian Open Education -->
+          <article class="project-card" data-tags="education llm">
+            <div class="card-body">
+              <div class="card-top">
+                <span class="mono-tag">Open Educational Resources · Persian</span>
+              </div>
+              <h3><a href="https://github.com/mahdishahsavari/LLMs_Tutorial_In_Persian" target="_blank" rel="noopener noreferrer">Persian LLM &amp; Agent Tutorials</a></h3>
+              <p>
+                Open-source teaching notebooks authored for the Persian-speaking ML community covering Transformer fundamentals, RAG architectures, and production multi-step agent design with LangChain and LangGraph.
+              </p>
+              <div class="card-footer">
+                <a class="inline-link" href="https://github.com/mahdishahsavari/LLMs_Tutorial_In_Persian" target="_blank" rel="noopener noreferrer">LLMs Course →</a>
+                <a class="inline-link" href="https://github.com/mahdishahsavari/Building_Agents_Persian_Tutorial" target="_blank" rel="noopener noreferrer">Agents Course →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLIED AI SYSTEMS (PRIVATE / INDUSTRY CASE STUDIES) -->
+    <section id="systems" class="section" aria-labelledby="systems-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Engineering &amp; Production Systems</p>
+            <h2 id="systems-heading">Selected Applied AI Systems</h2>
+          </div>
+          <p class="section-note">
+            Source code is private under commercial/confidential engagements. Click any system for architecture and evaluation details.
+          </p>
+        </div>
+
+        <div class="systems-grid">
+          <article class="system-card">
+            <div class="system-head">
+              <span class="mono-tag">Fraud Detection · Graph &amp; Tabular ML</span>
+              <span class="privacy-badge">Private Code</span>
+            </div>
+            <h3>SEPAR — Healthcare Claims Fraud &amp; Network Anomaly Platform</h3>
+            <p>
+              Full pre- and post-payment claims monitoring engine combining supervised risk scoring, unknown-pattern anomaly detection, hidden collusion-network discovery, and an auditable medical copilot.
+            </p>
+            <button type="button" class="card-action-btn" data-open-dialog="case-separ">
+              Inspect architecture &amp; methodology →
+            </button>
+          </article>
+
+          <article class="system-card">
+            <div class="system-head">
+              <span class="mono-tag">Document AI · Dual-Engine Persian OCR</span>
+              <span class="privacy-badge">Private Code</span>
+            </div>
+            <h3>AVAND — Automated Medical Document OCR &amp; Claims Adjudication</h3>
+            <p>
+              End-to-end medical claim assessment pipeline using benchmarked dual-engine Persian OCR (Tesseract + PaddleOCR PP-OCRv5) with automated cross-checking, orientation verification, and tariff/policy validation.
+            </p>
+            <button type="button" class="card-action-btn" data-open-dialog="case-avand">
+              Inspect architecture &amp; methodology →
+            </button>
+          </article>
+
+          <article class="system-card">
+            <div class="system-head">
+              <span class="mono-tag">Edge AI · On-Device Computer Vision</span>
+              <span class="privacy-badge">Private Code</span>
+            </div>
+            <h3>Aina — On-Device Smartphone Inspection &amp; Damage Detection</h3>
+            <p>
+              Cross-platform Edge CV diagnostic suite running quantized detection and damage-classification models natively via LiteRT (GPU) on Android (Kotlin/Compose) and ONNX Runtime WebGPU in a React 19 PWA.
+            </p>
+            <button type="button" class="card-action-btn" data-open-dialog="case-aina">
+              Inspect architecture &amp; methodology →
+            </button>
+          </article>
+
+          <article class="system-card">
+            <div class="system-head">
+              <span class="mono-tag">Regulatory RAG · Compliance AI</span>
+              <span class="privacy-badge">Private Code</span>
+            </div>
+            <h3>PANAH — Time-Aware Regulatory RAG &amp; Policy Compliance Engine</h3>
+            <p>
+              Hybrid retrieval assistant (BM25 + Qdrant) enforcing effective-date filtering across legal circulars, paired with 22 automated policy-compliance rules, complaint triage, and human-feedback learning queues.
+            </p>
+            <button type="button" class="card-action-btn" data-open-dialog="case-panah">
+              Inspect architecture &amp; methodology →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE -->
+    <section id="background" class="section section-alt" aria-labelledby="background-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Academic &amp; Professional Trajectory</p>
+            <h2 id="background-heading">Education &amp; Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-col">
+            <h3 class="col-title">Education</h3>
+            <ol class="timeline">
+              <li>
+                <div class="tl-meta">Kharazmi University, Tehran · GPA 16.79 / 20</div>
+                <h4>M.Sc. in Computer Science (Data Mining)</h4>
+                <p>
+                  Thesis: <em>Development of an Intelligent System for Rate Prediction and Risk Analysis in Fire Insurance</em>. Supervised by Dr. Zahra Nilforoushan and Dr. Keivan Borna. Recipient of an industry graduate scholarship.
+                </p>
+              </li>
+              <li>
+                <div class="tl-meta">Shahid Beheshti University, Tehran</div>
+                <h4>B.Sc. in Civil Engineering</h4>
+                <p>
+                  Strong foundation in applied mathematics, numerical modeling, probability, and engineering systems before transitioning to graduate Computer Science and Machine Learning research.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-col">
+            <h3 class="col-title">Experience</h3>
+            <ol class="timeline">
+              <li>
+                <div class="tl-meta">Nov 2024 – 2026 (2 years) · Industry Graduate Scholarship</div>
+                <h4>AI Specialist &amp; Data Analyst — Saman Insurance</h4>
+                <p>
+                  Designed, validated, and deployed the end-to-end fire insurance risk management system used at headquarters; built in-house open-source LLM underwriting assistants (Qwen, Gemma, Llama) and predictive models with FastAPI &amp; React interfaces.
+                </p>
+              </li>
+              <li>
+                <div class="tl-meta">3 years · Settia, Vista, Delta &amp; University Startup</div>
+                <h4>Full-Stack Software Engineer</h4>
+                <p>
+                  Engineered production web applications with React, Next.js, NestJS, TypeScript, REST APIs, and relational/vector databases — enabling me to ship research models as complete, reproducible systems rather than isolated notebooks.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <p class="eyebrow">Prospective PhD Supervisors &amp; Collaborators</p>
+            <h2 id="contact-heading">Get in Touch</h2>
+            <p class="contact-text">
+              I am actively seeking a funded <strong>PhD position in Europe</strong> in Machine Learning, Natural Language Processing, Uncertainty Quantification, or Reliable AI. I would be glad to share my full Academic CV, manuscripts, or live technical walkthroughs upon request.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-row">
+              <a class="email-display" href="mailto:m.shahsavari@khu.ac.ir">m.shahsavari@khu.ac.ir</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn" data-copy="m.shahsavari@khu.ac.ir">
+                Copy Email
+              </button>
+            </div>
+            <div class="contact-links">
+              <a href="https://scholar.google.com/citations?user=4eQ_SuMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://github.com/mahdishahsavari" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://huggingface.co/mahdishahsavari" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Mahdi Shahsavari · Hosted on GitHub Pages</p>
+      <p>Languages: Persian (Native), English (Fluent)</p>
+    </div>
+  </footer>
+
+  <!-- Live region for copy-to-clipboard announcements -->
+  <div class="sr-only" aria-live="polite" id="status-announcer"></div>
+
+  <!-- ==================== NATIVE MODAL DIALOGS ==================== -->
+
+  <!-- BibTeX: AOML -->
+  <dialog id="bibtex-aoml" closedby="any" aria-labelledby="bibtex-aoml-title">
+    <div class="dialog-header">
+      <h1 id="bibtex-aoml-title">BibTeX — AOML (2026)</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <pre role="region" aria-labelledby="bibtex-aoml-title" tabindex="0"><code id="code-bibtex-aoml">@misc{shahsavari2026aoml,
+  author       = {Mahdi Shahsavari},
+  title        = {Atomic Orbital Machine Learning: A Hilbert-Space Learning Framework via Schr{\"o}dinger Potential Dynamics and Quantum Density Matrix Interference},
+  year         = {2026},
+  howpublished = {Preprint on Research Square / Zenodo},
+  doi          = {10.5281/zenodo.21939942},
+  url          = {https://www.researchsquare.com/article/rs-11852154/v1},
+  note         = {Under review at Applied Intelligence}
+}</code></pre>
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-primary btn-sm" data-copy-target="code-bibtex-aoml" autofocus>Copy BibTeX</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary btn-sm">Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- BibTeX: Thesis -->
+  <dialog id="bibtex-thesis" closedby="any" aria-labelledby="bibtex-thesis-title">
+    <div class="dialog-header">
+      <h1 id="bibtex-thesis-title">BibTeX — Fire Insurance Risk Agent (2026)</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <pre role="region" aria-labelledby="bibtex-thesis-title" tabindex="0"><code id="code-bibtex-thesis">@misc{shahsavari2026fireinsurance,
+  author       = {Mahdi Shahsavari and Zahra Nilforoushan and Keivan Borna},
+  title        = {Development of an Intelligent System for Rate Prediction and Risk Analysis in Fire Insurance},
+  year         = {2026},
+  howpublished = {M.Sc. Thesis, Kharazmi University / Preprint on SSRN},
+  url          = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7709018}
+}</code></pre>
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-primary btn-sm" data-copy-target="code-bibtex-thesis" autofocus>Copy BibTeX</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary btn-sm">Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Case Study: SEPAR -->
+  <dialog id="case-separ" closedby="any" aria-labelledby="case-separ-title">
+    <div class="dialog-header">
+      <h1 id="case-separ-title">SEPAR — Healthcare Claims Fraud &amp; Network Anomaly Platform</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Problem:</strong> Detect healthcare claims fraud, billing abuse, and coordinated provider/patient collusion rings both before and after payout while providing citable evidence for Special Investigation Units (SIU).</p>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li><strong>Multi-Signal Scoring Engine:</strong> Combines supervised risk models, rule-based compliance guards, and unsupervised anomaly detection for previously unseen billing schemes.</li>
+        <li><strong>Hidden-Network Forensics:</strong> Extracts entity-relation graphs across providers, clinics, and claimants to expose abnormal co-occurrence clusters and repeat referral rings.</li>
+        <li><strong>Auditable Medical Copilot &amp; Feedback Loop:</strong> Closed-loop case dossier management where investigator outcomes feed back into validation and recalibration.</li>
+      </ul>
+      <p class="dialog-stack"><strong>Stack:</strong> Python · FastAPI · scikit-learn / GBDTs · Graph Forensics · Vector Store · React PWA · pytest</p>
+      <p class="dialog-note">Source code and datasets are private under commercial confidentiality. Architecture walkthrough available on request.</p>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Case Study: AVAND -->
+  <dialog id="case-avand" closedby="any" aria-labelledby="case-avand-title">
+    <div class="dialog-header">
+      <h1 id="case-avand-title">AVAND — Dual-Engine Persian Medical Document OCR &amp; Adjudication</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Problem:</strong> Extract structured line items, prescriptions, stamps, and identity fields from noisy, rotated, multi-page Persian medical invoices and verify them against policy coverage and medical tariffs.</p>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li><strong>Benchmarked Dual-Engine OCR:</strong> Combines <code>Tesseract (fas)</code> and <code>PaddleOCR (PP-OCRv5)</code> with automatic confidence-triggered cross-checking, perspective correction, and reading-verified page orientation.</li>
+        <li><strong>Domain-Aware Post-Processing:</strong> Validates national ID checksums, Jalali dates, Persian-to-Latin digit confusions, multi-reader stamp voting, and optical prescription tables.</li>
+        <li><strong>Deterministic Adjudication &amp; Auditability:</strong> Cross-checks extracted items against policy ceilings, deductibles, and tariffs with per-deduction explanations and dual-signature payout governance.</li>
+      </ul>
+      <p class="dialog-stack"><strong>Stack:</strong> Python · PaddleOCR (PP-OCRv5) · Tesseract · OpenCV · PostgreSQL + pgvector · FastAPI · React</p>
+      <p class="dialog-note">Source code is private under commercial confidentiality. Benchmark summary available on request.</p>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Case Study: Aina -->
+  <dialog id="case-aina" closedby="any" aria-labelledby="case-aina-title">
+    <div class="dialog-header">
+      <h1 id="case-aina-title">Aina — On-Device Computer Vision &amp; Smartphone Diagnostics</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Problem:</strong> Perform real-time physical screen/body damage inspection and hardware health verification for smartphone insurance onboarding entirely on-device without cloud GPU latency or privacy exposure.</p>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li><strong>Dual Edge Runtime:</strong> Quantized object detection (<code>detector</code>, <code>detector_lite</code>) and crack/damage models deployed natively on Android (Kotlin, Jetpack Compose, CameraX, <strong>LiteRT GPU</strong>, ML Kit OCR) and in the browser (React 19, TypeScript, <strong>ONNX Runtime WebGPU</strong>).</li>
+        <li><strong>Multimodal Hardware Checks:</strong> Automated speaker/microphone signal processing, IMEI OCR extraction, touchscreen/display grid verification, battery/sensor telemetry, and live mirror-assisted physical inspection.</li>
+      </ul>
+      <p class="dialog-stack"><strong>Stack:</strong> PyTorch → TFLite / LiteRT (GPU) &amp; ONNX Runtime (WebGPU) · Kotlin / Jetpack Compose · React 19 · TypeScript</p>
+      <p class="dialog-note">Private commercial project. Technical walkthrough available on request.</p>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Case Study: PANAH -->
+  <dialog id="case-panah" closedby="any" aria-labelledby="case-panah-title">
+    <div class="dialog-header">
+      <h1 id="case-panah-title">PANAH — Time-Aware Regulatory RAG &amp; Compliance Assistant</h1>
+      <form method="dialog">
+        <button type="submit" class="icon-close" aria-label="Close dialog">×</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p><strong>Problem:</strong> Answer domain-specific insurance regulation and policy coverage questions accurately while respecting historical effective dates of legal circulars and preventing hallucinated legal advice.</p>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li><strong>Temporal Hybrid Retrieval:</strong> Combines lexical <code>BM25</code> and dense <code>Qdrant</code> vector search filtered by insurance line, document class, and validity-at-date metadata.</li>
+        <li><strong>Rule-Grounded Policy Verification:</strong> Parses uploaded PDF/DOCX policies against 22 structured compliance rules and links coverage answers directly to policy clauses and statutory articles.</li>
+        <li><strong>Versioned Knowledge &amp; Learning Queue:</strong> Document versioning with rollback, expert-approved answer memory, and continuous feedback queues.</li>
+      </ul>
+      <p class="dialog-stack"><strong>Stack:</strong> Python · FastAPI · Qdrant · BM25 · OpenAPI · Docker · React</p>
+      <p class="dialog-note">Private commercial project. Architecture demo available on request.</p>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn-primary btn-sm" autofocus>Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
